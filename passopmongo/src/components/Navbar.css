@@ -1,0 +1,29 @@
+.navchiled{
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.navchiled:hover{
+    background-color: #000;
+    transition-duration: 1s;
+}
+ul{
+    display: flex;
+gap: 50px;
+position: absolute;
+right:40px;
+top:-6px;
+}
+
+.nav_holder{
+    position: relative;
+    bottom:5px;
+}
+
+.nav_holder > img{
+border-radius: 10px;
+}

@@ -1,0 +1,81 @@
+.Form_holder{
+    height:50vh;
+    width: 90vw;
+    position: absolute;
+    left:5vw;
+    top:35vh;
+    
+}
+
+input[name='site']{
+    width:80vw;
+    border-radius: 5px;
+    height: 8px;
+    margin:10px;
+    position: relative;
+    left:40px;
+    padding: 10px;
+    border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+input[name = 'username']{
+    width:60vw;
+    border-radius: 5px;
+    height: 8px;
+    margin:10px;
+    position: relative;
+    left:40px;
+    padding: 10px;
+    border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+input[name = 'password']{
+    width:20vw;
+    border-radius: 5px;
+    height: 8px;
+    margin:10px;
+    position: relative;
+    left:40px;
+    padding: 10px;
+    border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+.show_password{
+    height: 25px;
+    position: absolute;
+    top:58px;
+    right: 10px;
+    clip-path: circle();
+}
+
+.save_password{
+    position: relative;
+    left:40vw;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-radius: 10px;
+
+}
+
+.save_password::selection{
+    background-color: red;
+}
+
+.save_password:hover{
+    height:10%;
+  
+}
+
+.save_password > img{
+   
+ padding: 0px;
+ margin: 0px;
+ height:20px;
+ position: relative;
+ top:2px;
+}

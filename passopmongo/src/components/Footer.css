@@ -1,0 +1,12 @@
+.footer{
+    position: fixed;
+    bottom:-5px;
+    width:100vw;
+    height: 40px;
+    margin: 0px;
+    background-color:#000000b9;
+    left:0px;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+

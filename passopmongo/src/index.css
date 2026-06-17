@@ -1,0 +1,8 @@
+body{
+  background-image: url(/background.jpg);
+  color: white;
+}
+
+img{
+  cursor:pointer;
+}
